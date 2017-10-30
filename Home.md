@@ -1,8 +1,8 @@
-Autosar wiki
-============
+# Autosar wiki
 
-Current Project Focus
----------------------
+
+## Current Project Focus
+
 
 * Rudimentary AUTOSAR 4 support
 
@@ -11,4 +11,4 @@ Current Project Focus
 * Refocus effort to make it easier to programmatically build the internal AUTOSAR model directly from Python script instead of relying on loading/saving XML files.
 
 
- 
+
