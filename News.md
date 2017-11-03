@@ -1,0 +1,28 @@
+# Filters are replacing packages in toXML, saveXML methods
+
+_2017-11-03_
+
+I've decided to deprecate the usage of the packages argument when generating XML (saveXML/toXML).
+Instead I have introduced the filters argument that is more versatile than packages. The filters argument can do the same as packages argument but it also has the capability of filtering out specific elements in the workspace. It also supports the wildcard character '*' that can be used to match any package or element name.
+
+Starting from autosar 0.3.4, instead of writing something like this:
+
+`ws.saveXML('SomeComponent.arxml', packages=['ComponentTypes'])`
+
+You should write this instead:
+
+`ws.saveXML('SomeComponent.arxml', filters=['/ComponentTypes'])`
+
+Filters can contain slashes so that you can filter out sub-packages, like this:
+
+`ws.saveXML('DataTypes.arxml', filters=['/DataTypes/BaseTypes'])`
+
+When a filter string ends with a package name like above, it is implicitly treated as
+
+`ws.saveXML('DataTypes.arxml', filters=['/DataTypes/BaseTypes/*'])`
+
+The asterisk is a wildcard that can be used to filter out all elements (or sub-packages) at a certain level.
+
+Note: Partial wildcard matching (Like "DataTypes/PartialName_*" is not yet supported)
+
+The packages argument will continue to exist in the saveXML, toXML methods for now but will be converted internally to a corresponding filters arguments.
