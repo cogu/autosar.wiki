@@ -1,3 +1,9 @@
+# Code indentation change
+
+_2017-11-18_
+
+The current indentation of the autosar source code is 3 spaces. Since PEP8 uses 4 spaces I've decided to go with 4 spaces instead. This change in the source code will take place over a period of time in the feature/ar4_api branch.
+
 # Filters are replacing packages in toXML, saveXML methods
 
 _2017-11-03_
