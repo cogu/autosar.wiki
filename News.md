@@ -1,3 +1,10 @@
+# Documentation
+
+_2019-08-06_
+
+After being away from the project due to lack of time I have now started working on a new documentation structure.
+I plan to spent on average 1 hour/day on this effort for the next month or two.
+
 # Code indentation change
 
 _2017-11-18_
