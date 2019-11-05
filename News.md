@@ -1,5 +1,10 @@
 # Documentation
 
+_2019-11-05_
+I will make a refactor step where I will extract port and comspec classes from submodule autosar.component and move them into a new submodule named autosar.port.
+This change might break your existing code but should be easy to fix by simply changing autosar.component.RequirePort to autosar.port.RequirePort and doing the same for ProvidePort.
+After making this change and updating some of the documentation I will finally merge to master and tag the release as 0.3.6.
+
 _2019-08-06_
 
 After being away from the project due to lack of time I have now started working on a new documentation structure.
