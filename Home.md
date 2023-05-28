@@ -1,3 +1,0 @@
-# Autosar wiki
-
-TBD
