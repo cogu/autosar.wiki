@@ -41,9 +41,9 @@ Below is a rough idea of a roadmap:
 
 **v0.5.0:** Data types
 
-**v0.5.1:** Port interfaces
+**v0.5.1:** Constants
 
-**v0.5.2:** Constants
+**v0.5.2:** Port interfaces
 
 **v0.5.3:** Components and ports
 
