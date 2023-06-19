@@ -68,7 +68,10 @@ Most notably, at the moment the Workspace class isn't implemented. Instead use a
 
 Collectable elements are those that can be added to an ARPackage.
 
-* SwBaseType
+* BaseType
+* CompuMethod
+* DataConstraint
+* Unit
 
 ### Non-collectable Elements
 
@@ -76,7 +79,12 @@ Non-collectible elements are those that are used as sub-elements of collectible 
 
 #### Documentation elements
 
+* DocumentationBlock
 * EmphasisText
-* Superscript
+* MultiLanguageLongName
+* MultiLanguageOverviewParagraph
+* MultiLanguageParagraph
+* MultiLanguageVerbatim
 * Subscript
+* Superscript
 * TechnicalTerm
