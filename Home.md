@@ -59,32 +59,5 @@ In short, version 0.5 will remain a development version and once it's stable eno
 
 ## Supported Elements
 
-Supported elements will be listed here. If an element is not mentioned below it's not yet fully supported. Partially supported elements
-or elements that is currently being implemented are not listed.
+The most up-to-date list of implemented elements is maintained in the CHANGELOG file.
 
-Most notably, at the moment the Workspace class isn't implemented. Instead use a Document object to place your packages (see code examples).
-
-### Collectable Elements
-
-Collectable elements are those that can be added to an ARPackage.
-
-* BaseType
-* CompuMethod
-* DataConstraint
-* Unit
-
-### Non-collectable Elements
-
-Non-collectible elements are those that are used as sub-elements of collectible elements or other non-collectible elements.
-
-#### Documentation elements
-
-* DocumentationBlock
-* EmphasisText
-* MultiLanguageLongName
-* MultiLanguageOverviewParagraph
-* MultiLanguageParagraph
-* MultiLanguageVerbatim
-* Subscript
-* Superscript
-* TechnicalTerm
