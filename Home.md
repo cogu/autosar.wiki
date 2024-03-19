@@ -34,28 +34,7 @@ rewrite it while making a number of design changes.
 
 ## Roadmap
 
-As this is a full rewrite of the code base it it will take some time until it has the same set of features as
-is available in v0.4.
-
-Below is a rough idea of a roadmap:
-
-**v0.5.0:** Data types
-
-**v0.5.1:** Constants
-
-**v0.5.2:** Port interfaces
-
-**v0.5.3:** Components and ports
-
-**v0.5.4:** Component (internal) behavior
-
-(There will probably be some intermediate versions here since behavior is a huge area.)
-
-**v0.5.?:** System description
-
-**v0.6.0:** Stable release
-
-In short, version 0.5 will remain a development version and once it's stable enough it will be relabeled as v0.6.
+See the README file for the most up-to-date roadmap.
 
 ## Supported Elements
 
