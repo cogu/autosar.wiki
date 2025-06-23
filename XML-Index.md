@@ -47,7 +47,8 @@ Package elements are XML elements that can be directly added to an AR-PACKAGE.
 Child elements are XML elements that in one way or another is a child element to one or more package elements.
 
 | XML Tag Name                             | Implemented | Element Category  | Python Class Name                         |
-| ---------------------------------------- | ----------- | ----------------- | ----------------------------------------- |
+|------------------------------------------|-------------|-------------------|-------------------------------------------|
+| ACCESSED-PARAMETER                       | v0.5.5      | InternalBehavior  | AutosarParameterRef                       |
 | ANNOTATION                               | v0.5.0      | Documentation     | Annotation                                |
 | ANNOTATION-TEXT                          | v0.5.0      | Documentation     | DocumentationBlock                        |
 | APPLICATION-ERROR                        | v0.5.2      | PortInterface     | ApplicationError                          |
@@ -56,8 +57,11 @@ Child elements are XML elements that in one way or another is a child element to
 | ARGUMENT-DATA-PROTOTYPE                  | v0.5.0      | DataType          | ArgumentDataPrototype                     |
 | ARRAY-VALUE-SPECIFICATION                | v0.5.1      | Constants         | ArrayValueSpecification                   |
 | ASSEMBLY-SW-CONNECTOR                    | v0.5.3      | SoftwareComponent | AssemblySwConnector                       |
+| ASYNCHRONOUS-SERVER-CALL-POINT           | v0.5.5      | InternalBehavior  | AsynchronousServerCallPoint               |
+| ASYNCHRONOUS-SERVER-CALL-RESULT-POINT    | v0.5.5      | InternalBehavior  | AsynchronousServerCallResultPoint         |
 | ASYNCHRONOUS-SERVER-CALL-RETURNS-EVENT   | v0.5.4      | InternalBehavior  | AsynchronousServerCallReturnsEvent        |
 | AUTOSAR-ENGINEERING-OBJECT               | v0.5.3      | CommonStructure   | AutosarEngineeringObject                  |
+| AUTOSAR-PARAMETER-IREF                   | v0.5.5      | InternalBehavior  | ParameterInAtomicSwcTypeInstanceRef       |
 | AUTOSAR-VARIABLE-IN-IMPL-DATATYPE        | v0.5.3      | InternalBehavior  | ArVariableInImplementationDataInstanceRef |
 | AUTOSAR-VARIABLE-IREF                    | v0.5.3      | InternalBehavior  | VariableInAtomicSWCTypeInstanceRef        |
 | BACKGROUND-EVENT                         | v0.5.4      | InternalBehavior  | BackgroundEvent                           |
@@ -66,6 +70,7 @@ Child elements are XML elements that in one way or another is a child element to
 | CLIENT-COM-SPEC                          | v0.5.3      | SoftwareComponent | ClientComSpec                             |
 | CLIENT-SERVER-OPERATION                  | v0.5.2      | PortInterface     | ClientServerOperation                     |
 | CODE                                     | v0.5.3      | CommonStructure   | Code                                      |
+| COMMUNICATION-BUFFER-LOCKING             | v0.5.5      | InternalBehavior  | CommunicationBufferLocking                |
 | COMPU-CONST                              | v0.5.0      | Computation       | CompuConst                                |
 | COMPU-DEFAULT-VALUE                      | v0.5.0      | Computation       | CompuConst                                |
 | COMPU-INTERNAL-TO-PHYS                   | v0.5.0      | Computation       | Computation                               |
@@ -87,11 +92,16 @@ Child elements are XML elements that in one way or another is a child element to
 | DISPLAY-NAME                             | v0.5.0      | Documentation     | SingleLanguageUnitNames                   |
 | ELEMENT                                  | v0.5.0      | DataType          | ApplicationArrayElement                   |
 | END-TO-END-TRANSFORMATION-COM-SPEC-PROPS | v0.5.3      | SystemTemplate    | EndToEndTransformationComSpecProps        |
+| EXCLUSIVE-AREA                           | v0.5.5      | InternalBehavior  | ExclusiveArea                             |
 | EXECUTABLE-ENTITY-ACTIVATION-REASON      | v0.5.4      | InternalBehavior  | ExecutableEntityActivationReason          |
 | EXTERNAL-TRIGGER-OCCURRED-EVENT          | v0.5.4      | InternalBehavior  | ExternalTriggerOccurredEvent              |
+| EXTERNAL-TRIGGERING-POINT                | v0.5.5      | InternalBehavior  | ExternalTriggeringPoint                   |
+| IDENT                                    | v0.5.5      | InternalBehavior  | ExternalTriggeringPointIdent              |
+| IDENT                                    | v0.5.5      | InternalBehavior  | ModeAccessPointIdent                      |
 | IMPLEMENTATION-DATA-TYPE-ELEMENT         | v0.5.0      | DataType          | ImplementationDataTypeElement             |
 | INIT-EVENT                               | v0.5.4      | InternalBehavior  | InitEvent                                 |
 | INTERNAL-CONSTRS                         | v0.5.0      | Constraint        | InternalConstraint                        |
+| INTERNAL-TRIGGERING-POINT                | v0.5.5      | InternalBehavior  | InternalTriggeringPoint                   |
 | INTRODUCTION                             | v0.5.0      | Documentation     | DocumentationBlock                        |
 | INVALIDATION-POLICY                      | v0.5.2      | PortInterface     | InvalidationPolicy                        |
 | ITEM-LABEL                               | v0.5.0      | Documentation     | MultiLanguageOverviewParagraph            |
@@ -101,12 +111,14 @@ Child elements are XML elements that in one way or another is a child element to
 | L-5                                      | v0.5.0      | Documentation     | LanguageVerbatim                          |
 | LABEL                                    | v0.5.0      | Documentation     | MultilanguageLongName                     |
 | LONG-NAME                                | v0.5.0      | Documentation     | MultilanguageLongName                     |
+| MODE-ACCESS-POINT                        | v0.5.5      | InternalBehavior  | ModeAccessPoint                           |
 | MODE-DECLARATION                         | v0.5.2      | ModeDeclaration   | ModeDeclaration                           |
 | MODE-DECLARATION-GROUP-PROTOTYPE         | v0.5.2      | ModeDeclaration   | ModeDeclarationGroupPrototype             |
 | MODE-GROUP                               | v0.5.2      | ModeDeclaration   | ModeDeclarationGroupPrototype             |
 | MODE-GROUP-IREF                          | v0.5.4      | SoftwareComponent | PModeGroupInAtomicSwcInstanceRef          |
 | MODE-IREF                                | v0.5.4      | SoftwareComponent | RModeInAtomicSwcInstanceRef               |
 | MODE-MANAGER-ERROR-BEHAVIOR              | v0.5.2      | ModeDeclaration   | ModeErrorBehavior                         |
+| MODE-SWITCH-POINT                        | v0.5.5      | InternalBehavior  | ModeSwitchPoint                           |
 | MODE-SWITCH-RECEIVER-COM-SPEC            | v0.5.3      | SoftwareComponent | ModeSwitchReceiverComSpec                 |
 | MODE-SWITCH-SENDER-COM-SPEC              | v0.5.3      | SoftwareComponent | ModeSwitchSenderComSpec                   |
 | MODE-SWITCHED-ACK                        | v0.5.3      | SoftwareComponent | ModeSwitchedAckRequest                    |
@@ -122,19 +134,24 @@ Child elements are XML elements that in one way or another is a child element to
 | NV-REQUIRE-COM-SPEC                      | v0.5.3      | SoftwareComponent | NvRequireComSpec                          |
 | OPERATION-INVOKED-EVENT                  | v0.5.4      | InternalBehavior  | OperationInvokedEvent                     |
 | OPERATION-IREF                           | v0.5.4      | SoftwareComponent | POperationInAtomicSwcInstanceRef          |
+| OPERATION-IREF                           | v0.5.5      | SoftwareComponent | ROperationInAtomicSwcInstanceRef          |
 | P                                        | v0.5.0      | Documentation     | MultiLanguageParagraph                    |
 | P-PORT-IN-COMPOSITION-INSTANCE-REF       | v0.5.3      | SoftwareComponent | PortInCompositionTypeInstanceRef          |
 | P-PORT-PROTOTYPE                         | v0.5.3      | SoftwareComponent | ProvidePortPrototype                      |
+| PARAMETER-ACCESS                         | v0.5.5      | InternalBehavior  | ParameterAccess                           |
 | PARAMETER-DATA-PROTOTYPE                 | v0.5.0      | DataType          | ParameterDataPrototype                    |
 | PARAMETER-PROVIDE-COM-SPEC               | v0.5.3      | SoftwareComponent | ParameterProvideComSpec                   |
 | PARAMETER-REQUIRE-COM-SPEC               | v0.5.3      | SoftwareComponent | ParameterRequireComSpec                   |
 | PASS-THROUGH-SW-CONNECTOR                | v0.5.3      | SoftwareComponent | PassThroughSwConnector                    |
 | PHYS-CONSTRS                             | v0.5.0      | Constraint        | PhysicalConstraint                        |
+| PORT-API-OPTION                          | v0.5.5      | InternalBehavior  | PortApiOption                             |
+| PORT-DEFINED-ARGUMENT-VALUE              | v0.5.5      | InternalBehavior  | PortDefinedArgumentValue                  |
 | PR-PORT-PROTOTYPE                        | v0.5.3      | SoftwareComponent | PRPortPrototype                           |
 | PRM-UNIT                                 | v0.5.0      | Documentation     | SingleLanguageUnitNames                   |
 | PROVIDER-IREF                            | v0.5.3      | SoftwareComponent | PortInCompositionTypeInstanceRef          |
 | QUEUED-RECEIVER-COM-SPEC                 | v0.5.3      | SoftwareComponent | QueuedReceiverComSpec                     |
 | QUEUED-SENDER-COM-SPEC                   | v0.5.3      | SoftwareComponent | QueuedSenderComSpec                       |
+| R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF  | v0.5.5      | SoftwareComponent | RModeGroupInAtomicSwcInstanceRef          |
 | R-PORT-IN-COMPOSITION-INSTANCE-REF       | v0.5.3      | SoftwareComponent | PortInCompositionTypeInstanceRef          |
 | R-PORT-PROTOTYPE                         | v0.5.3      | SoftwareComponent | RequirePortPrototype                      |
 | REASON                                   | v0.5.0      | Documentation     | MultiLanguageOverviewParagraph            |
@@ -144,6 +161,7 @@ Child elements are XML elements that in one way or another is a child element to
 | REQUESTER-IREF                           | v0.5.3      | SoftwareComponent | PortInCompositionTypeInstanceRef          |
 | REQUIRED-TRIGGER-IREF                    | v0.5.4      | SoftwareComponent | RTriggerInAtomicSwcInstanceRef            |
 | RUNNABLE-ENTITY                          | v0.5.4      | InternalBehavior  | RunnableEntity                            |
+| RUNNABLE-ENTITY-ARGUMENT                 | v0.5.5      | InternalBehavior  | RunnableEntityArgument                    |
 | SCALE-CONSTR                             | v0.5.0      | Constraint        | ScaleConstraint                           |
 | SERVER-COM-SPEC                          | v0.5.3      | SoftwareComponent | ServerComSpec                             |
 | SUB                                      | v0.5.0      | Documentation     | SubScript                                 |
@@ -162,6 +180,7 @@ Child elements are XML elements that in one way or another is a child element to
 | SWC-MODE-MANAGER-ERROR-EVENT             | v0.5.4      | InternalBehavior  | SwcModeManagerErrorEvent                  |
 | SWC-MODE-SWITCH-EVENT                    | v0.5.4      | InternalBehavior  | SwcModeSwitchEvent                        |
 | SYMBOL-PROPS                             | v0.5.0      | DataType          | SymbolProps                               |
+| SYNCHRONOUS-SERVER-CALL-POINT            | v0.5.5      | InternalBehavior  | SynchronousServerCallPoint                |
 | TEXT-VALUE-SPECIFICATION                 | v0.5.1      | Constants         | TextValueSpecification                    |
 | TIMING-EVENT                             | v0.5.4      | InternalBehavior  | TimingEvent                               |
 | TRANSFORMER-HARD-ERROR-EVENT             | v0.5.4      | InternalBehavior  | TransformerHardErrorEvent                 |
@@ -174,3 +193,4 @@ Child elements are XML elements that in one way or another is a child element to
 | VARIABLE-DATA-PROTOTYPE                  | v0.5.0      | DataType          | VariableDataPrototype                     |
 | VERBATIM                                 | v0.5.0      | Documentation     | MultiLanguageVerbatim                     |
 | VG                                       | v0.5.1      | CalibrationData   | ValueGroup                                |
+| WAIT-POINT                               | v0.5.5      | InternalBehavior  | WaitPoint                                 |
